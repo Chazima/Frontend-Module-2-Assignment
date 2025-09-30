@@ -1,0 +1,17 @@
+Test your understanding of frontend core concepts by answering the following questions.
+
+Using the building analogy from the notes, if HTML is the skeleton and CSS is the skin, what specific, dynamic role does JavaScript play?
+
+A developer wants to build a complex single-page application for a large enterprise. Based on their characteristics, why might they choose Angular over jQuery for this project?
+
+What is the key technical difference between how a Single-Page Application (SPA) like one built with React loads content versus a traditional multi-page website?
+
+A webpage looks perfect on a desktop but its images are pixelated and its layout is broken on a mobile phone. Which two specific responsive web development techniques were likely not implemented correctly?
+
+The notes state that HTML should be "semantic." What is one practical benefit of using a semantic HTML tag like <nav> or <article> instead of a generic <div>?
+
+In CSS, what does the "Cascading" in "Cascading Style Sheets" mean, and why should a developer avoid overusing !important?
+
+A developer is building a responsive layout and wants elements to automatically reflow and resize within a container. Which modern CSS layout system—Flexbox or Grid—is typically better suited for this one-dimensional layout problem?
+
+What is the primary purpose of the <meta name="viewport"> tag in the HTML <head>, and what problem does it solve for mobile users?
